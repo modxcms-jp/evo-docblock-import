@@ -1,0 +1,15 @@
+{
+    "schemaVersion": 1,
+    "name": "modxcms-jp/docblock-import",
+    "type": "plugin",
+    "elementName": "DocBlock Import",
+    "version": "1.0.0",
+    "description": "プラグインの編集画面で、コードの DocBlock から名前・説明・イベント・カテゴリー・プロパティを取り込む",
+    "category": "Manager and Admin",
+    "file": "plugin.php",
+    "installSet": ["base"],
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://github.com/modxcms-jp/evo-docblock-import",
+    "requires": {"evo": ">=1.4.0", "php": ">=7.4"},
+    "events": ["OnPluginFormRender", "OnPluginFormSave"]
+}
